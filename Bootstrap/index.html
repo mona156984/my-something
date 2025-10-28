@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body> 
+
+    <!-- رقم 1 -->
+<h2>Navbar</h2>
+
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: rgb(123, 90, 123);">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">تجربتي</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">في</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">بكم</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            وسهلا
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">اهلا</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+    <div class="container mt-3">
+
+<!-- رقم 2 -->
+  <h2>Buttons</h2>
+
+     <button type="button" class="btn btn-primary" style="background-color: rgb(123, 90, 123); border-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);">Hi</button>
+     <button type="button" class="btn btn-secondary" style= "background-color: rgba(92, 144, 81, 0.668); border-color: rgba(92, 144, 81, 0.668); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5); ">أهلا</button>
+     <button type="button" class="btn btn-success">Success</button>
+     <button type="button" class="btn btn-danger">Danger</button>
+     <button type="button" class="btn btn-warning">Warning</button>
+     <button type="button" class="btn btn-link">Link</button>
+
+    <hr> 
+
+<!-- رقم 3 -->
+  <h2>Cards</h2>
+   
+  <div class="card" style="width: 18rem;">
+  <img src="6050858173125561353_121.jpg" class="card-img-top" alt="رسمة جميلة">
+  <div class="card-body">
+    <h5 class="card-title" style="direction: rtl;">رسمة جميلة</h5>
+    <p class="card-text">لطرح رايك عن الرسمة.</p>
+    <a href="#" class="btn btn-primary" style="background-color: rgb(123, 90, 123); border-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);">انضم هنا</a>
+  </div>
+</div>
+
+<hr>
+
+<!-- رقم 4 -->
+<h2>Carousel</h2>
+<div id="carouselExampleIndicators" class= "carousel slide style= max-width: 100%; max-height: 300px; margin-bottom: 30px">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img style="max-height: 300px ;" src="6050858173125561354_120.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img style="max-height: 300px ;" src="6050858173125561355_120.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img style="max-height: 300px ;" src="6050858173125561353_121.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<hr>
+
+<!-- رقم 5 -->
+<h2>Collapse</h2>
+   <p>
+  <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample" style="background-color: rgb(123, 90, 123); border-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);">
+    اهلا وسهلا
+  </button>
+</p>
+<div style="min-height: 120px;">
+  <div class="collapse collapse-horizontal" id="collapseWidthExample">
+    <div class="card card-body" style="width: 300px; background-color: rgb(123, 90, 123); border-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);">
+      اتمنى ان شغلي عاجبكم شكرا لكم
+    </div>
+  </div>
+</div>
+
+<hr> 
+
+<!-- رقم 6 -->
+<h2>Modal</h2>
+
+
+<!-- زر لتشغيل المودال -->
+<div class=" my-3">
+  <button type="button" 
+          class="btn btn-lg btn-primary px-2 py-1"
+          data-bs-toggle="modal" data-bs-target="#exampleModal"
+          style="background-color: rgb(123, 90, 123); border-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);font-size: 15px;">حياكم الله
+  </button>
+</div>
+
+
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Modal body text goes here.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+     <hr>
+
+   <!-- رقم 7 -->
+   <h2>Tooltip</h2>
+   <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="top" title="Tooltip on top">واحد</button>
+   <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="right" title="Tooltip on right" style=" background-color: rgb(123, 90, 123); border-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);" >اثنين</button>
+   <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Tooltip on bottom" style=" background-color: rgb(123, 90, 123); border-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);" >Tooltip on bottom</button>
+   <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="left" title="Tooltip on left" style=" background-color: rgb(123, 90, 123); border-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);" >Tooltip on left</button>  
+
+<hr>
+
+<!-- رقم 8 -->
+<h2>Forms</h2>
+
+<form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">ضع ايميلك هنا</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">لا تنسى ذكر الله</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">كلمة المرور</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">انا انسان</label>
+  </div>
+  <button type="submit" class="btn btn-primary">ارسل</button>
+</form>
+
+<hr>
+
+<!-- رقم 9 -->
+<h2>Range</h2>
+
+<label for="range1" class="form-label">صل على محمد</label>
+<input type="range" class="form-range" id="range1">
+
+<hr>
+
+<!-- رقم 10 -->
+<h2>Alert</h2>
+
+<div class="alert alert-primary" role="alert">
+ Modal عندي مشكله ومو عارفه ليه ما تفعل عندي
+</div>
+
+<hr>
+
+<!-- رقم 11 -->
+<h2>Grid system</h2>
+
+ <div class="container text-center" style="background-color: rgb(123, 90, 123); box-shadow: 0px 10px 10px rgba(100, 100, 100, 0.5);">
+  <div class="row">
+    <div class="col" style="background-color: rgb(64, 103, 54);">
+      Column
+    </div>
+    <div class="col" style="background-color: rgb(81, 119, 121);">
+      عليكم
+    </div>
+    <div class="col" style="background-color: rgb(194, 210, 129);">
+     السلام
+    </div>
+  </div>
+ </div>
+
+
+
+
+
+<div style="height: 250px; width: 100%;"></div>
+</body>
+</html>
